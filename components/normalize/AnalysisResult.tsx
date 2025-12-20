@@ -27,6 +27,7 @@ export default function AnalysisResult({ result }: { result: AIResult }) {
                     <div className="mt-6">
                         <h3 className="text-xl text-white/70">Code Solution</h3>
                         <pre className="mt-2 overflow-x-auto rounded-xl bg-white/90 p-4">
+                            <span className='text-slate-700 block'>{result.modifiedCode.language}</span>
               <code className="text-sm font-mono text-slate-900">
                 {result.modifiedCode.code}
               </code>
