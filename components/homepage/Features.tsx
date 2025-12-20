@@ -3,7 +3,7 @@ import { Cpu, Globe, Zap, Shield, Code2, BookOpen } from "lucide-react";
 const features = [
     {
         title: "Instant Normalization",
-        description: "Gemini 1.5 Flash processes your stack trace in milliseconds, stripping away the noise to find the root cause.",
+        description: "Gemini 2.5 Flash processes your stack trace in milliseconds, stripping away the noise to find the root cause.",
         icon: <Zap className="text-yellow-400" />,
     },
     {

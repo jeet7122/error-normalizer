@@ -10,7 +10,7 @@ export default function HeroSection() {
             {/* Small Badge for AI signal */}
             <Badge variant="secondary" className="mb-4 gap-1 px-3 py-1 bg-white/60 backdrop-blur-md border-white/20">
                 <Sparkles className="w-3 h-3 text-yellow-600" />
-                <span className="text-xs font-medium">Powered by Gemini 1.5 Flash</span>
+                <span className="text-xs font-medium">Powered by Gemini 2.5 Flash</span>
             </Badge>
 
             {/* Main Title */}
@@ -33,9 +33,11 @@ export default function HeroSection() {
                         Normalize My Error
                     </Button>
                 </Link>
-                <Button size="lg" variant="outline" className="px-8 font-semibold h-12 text-white hover:text-white text-md border-white/20 bg-white/5 hover:bg-white/10">
-                    How it works
-                </Button>
+                <Link href='/docs'>
+                    <Button size="lg" variant="outline" className="px-8 font-semibold h-12 text-white hover:text-white text-md border-white/20 bg-white/5 hover:bg-white/10">
+                        How it works
+                    </Button>
+                </Link>
             </div>
         </section>
     );

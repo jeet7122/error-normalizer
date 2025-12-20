@@ -5,15 +5,21 @@ import {
     siNodedotjs,
     siTailwindcss,
     siPython,
+    siRubyonrails,
+    siJavascript,
+    siRust
 } from "simple-icons/icons";
 
 const techs = [
     { name: "Next.js", icon: siNextdotjs },
     { name: "React", icon: siReact },
     { name: "TypeScript", icon: siTypescript },
+    { name: "Rust", icon: siRust },
+    { name: "JavaScript", icon: siJavascript },
     { name: "Node.js", icon: siNodedotjs },
     { name: "Tailwind CSS", icon: siTailwindcss },
     { name: "Python", icon: siPython },
+    { name: "Ruby on Rails", icon: siRubyonrails}
 ];
 
 function TechItem({ tech }: { tech: typeof techs[number] }) {

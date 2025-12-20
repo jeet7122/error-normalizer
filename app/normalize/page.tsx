@@ -1,6 +1,8 @@
 import ErrorForm from "@/components/normalize/ErrorForm";
+import {useAuth} from "@clerk/nextjs";
 
 export default function NormalizePage() {
+
     return (
         <main className="home min-h-screen pt-16 flex flex-col">
             <div className="p-0 mb-4">
@@ -8,7 +10,7 @@ export default function NormalizePage() {
                 <p className="text-sm text-muted-foreground text-center">Paste your trace on the left, get the fix on the right.</p>
             </div>
             <div className='ml-20 mb-10'>
-                <div className="flex-1 overflow-hidden w-[calc(100%-140px)] bg-black/40 backdrop-blur-md px-2">
+                <div className="flex-1 overflow-y-scroll w-[calc(100%-140px)] bg-black/40 backdrop-blur-md px-2">
                     <ErrorForm />
                 </div>
             </div>
