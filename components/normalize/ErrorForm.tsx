@@ -58,6 +58,7 @@ export default function ErrorFormSplit() {
         md:grid-cols-2
         md:px-4
 
+
         lg:grid-cols-[280px_1fr_1fr]
       "
         >
